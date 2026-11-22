@@ -1,0 +1,22 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int a, b, c, d, e;
+    cin >> a >> b >> c >> d >> e;
+
+    double srednia = (a + b + c + d + e) / 5.0;
+
+    int niedostateczne = 0;
+    if (a == 1) niedostateczne++;
+    if (b == 1) niedostateczne++;
+    if (c == 1) niedostateczne++;
+    if (d == 1) niedostateczne++;
+    if (e == 1) niedostateczne++;
+
+    cout << "Średnia: " << srednia << endl;
+    cout << "Niedostateczne: " << niedostateczne << endl;
+
+    return 0;
+}

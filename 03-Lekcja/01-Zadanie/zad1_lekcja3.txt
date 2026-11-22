@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    cin >> a >> b;
+
+    if (a > b) {
+        cout << "Większa: " << a << endl;
+        cout << "Mniejsza: " << b << endl;
+        cout << "Relacja: " << b << " < " << a << endl;
+    } else if (a < b) {
+        cout << "Większa: " << b << endl;
+        cout << "Mniejsza: " << a << endl;
+        cout << "Relacja: " << a << " < " << b << endl;
+    } else {
+        cout << "Liczby są równe" << endl;
+        cout << "Relacja: " << a << " == " << b << endl;
+    }
+
+    return 0;
+}
